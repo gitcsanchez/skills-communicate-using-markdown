@@ -7,10 +7,15 @@
 
 <h2>## Review</h2>
 
-fetch('https://jsonplaceholder.typicode.com/users/1')
-  .then(res => res.json())
-  .then(data => console.log(data))
-  .catch(err => console.error('Error:', err));
+{
+  "Print to console": {
+    "prefix": "log",
+    "body": [
+      "console.log('$1', $1);"
+    ],
+    "description": "Quick console log"
+  }
+}
 
 
 <ul>
